@@ -1,0 +1,1 @@
+document everything you can about the database itself, its schema, what the fields mean, and sql queries to run specific commands here
